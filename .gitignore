@@ -1,0 +1,19 @@
+# Environment secrets (keep .env.example tracked, ignore real .env files)
+.env
+.env.*
+!.env.example
+
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+.venv/
+__pycache__/
+*.py[cod]
+
+# User-uploaded media
+backend/uploads/
+
+# OS / editor artifacts
+.DS_Store
+*.log
